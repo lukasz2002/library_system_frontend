@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green-100: rgb(222, 240, 225);
+  --color-green-200: rgb(114, 186, 118);
+  --color-red-100: rgb(255, 215, 211);
+  --color-red-200: rgb(239, 119, 116);
+  --color-red-300: rgb(254, 96, 86);
+  --color-gray-100: rgb(249, 249, 249);
+  --color-gray-200: rgb(152, 152, 166);
+}
